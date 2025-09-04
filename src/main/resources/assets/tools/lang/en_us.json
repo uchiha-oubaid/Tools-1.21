@@ -1,0 +1,17 @@
+{
+  "item.tools.spear": "§5Spear§r",
+  "itemgroup.tools.more_tools": "§5TOOLS§r",
+  "item.tools.spear.tooltip": "very very very strong weapon",
+  "item.tools.wizard_stone": "Wizard Stone",
+  "item.tools.wizard_stone.tooltip": "will summons lighting when a mob §5hiten§r with it",
+  "painting.tools.oubaid.title": "Oubaid",
+  "painting.tools.oubaid.author": "ObdaHaji",
+  "painting.tools.full_oubaid.title": "Full Oubaid",
+  "painting.tools.full_oubaid.author": "ObdaHaji",
+  "item.tools.oubaid_music_disk": "§7Oubaid§r Music Disk",
+  "item.tools.oubaid_music_disk.desc": "Original Oubaid Music",
+  "item.tools.totem_of_oubaid": "Totem of Oubaid",
+  "block.tools.qualifilux": "§9Qualifilux§r",
+  "item.tools.raw_qualifilux": "Raw §9Qualifilux§r",
+  "tooltip.tools.raw_qualifilux": "§New ore§r"
+}
